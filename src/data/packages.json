@@ -1,0 +1,155 @@
+[
+  {
+    "id": "munnar-mist-3d",
+    "title": "Munnar Tea Hills & Mist Escape",
+    "location": "Idukki, Kerala",
+    "category": "Hill Station",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 7500,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=900&q=80",
+    "summary": "Explore rolling tea estates, misty viewpoints, and cool highland trails.",
+    "highlights": ["Eravikulam viewpoint", "Tea museum walkthrough", "Guided morning nature walk"],
+    "itinerary": [
+      { "day": 1, "title": "Arrive and settle into the hills", "details": "Pick-up from Kochi, drive through Cheeyappara and Valara waterfalls, check in at your estate stay and enjoy a sunset tea." },
+      { "day": 2, "title": "Eravikulam and tea country", "details": "Early walk to the Eravikulam viewpoint, visit the Tea Museum, then spend the afternoon at Mattupetty Dam and Echo Point." },
+      { "day": 3, "title": "Morning trail and return", "details": "Guided nature walk through the estate, breakfast with valley views, then drive back to Kochi." }
+    ],
+    "inclusions": ["2 nights estate stay", "Daily breakfast and dinner", "AC cab for all transfers", "Guide for the nature walk", "Eravikulam entry tickets"],
+    "exclusions": ["Lunch", "Personal expenses", "Camera fees", "Travel insurance"]
+  },
+  {
+    "id": "alleppey-houseboat-3d",
+    "title": "Alleppey Backwater Houseboat Drift",
+    "location": "Alappuzha, Kerala",
+    "category": "Beach",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 8800,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80",
+    "summary": "Cruise Vembanad Lake on a private houseboat with home-cooked Kerala meals.",
+    "highlights": ["Overnight houseboat cruise", "Village canoe ride", "Karimeen fry dinner on deck"],
+    "itinerary": [
+      { "day": 1, "title": "Board the houseboat", "details": "Check in at noon, cruise the main canals with a Kerala lunch, and moor near a coconut grove for the evening." },
+      { "day": 2, "title": "Vembanad Lake and village life", "details": "Open-lake cruise after breakfast, a canoe ride through narrow village channels, and a fresh fish dinner on deck." },
+      { "day": 3, "title": "Alleppey beach and departure", "details": "Disembark after breakfast, visit Alleppey Beach and the old lighthouse, then drop-off at the station or airport." }
+    ],
+    "inclusions": ["1 night private houseboat", "1 night lakeside homestay", "All meals on the houseboat", "Canoe ride", "Station or airport transfer"],
+    "exclusions": ["Alcohol", "Meals at the homestay beyond breakfast", "Tips for the crew", "Personal expenses"]
+  },
+  {
+    "id": "varkala-cliff-3d",
+    "title": "Varkala Cliff & Papanasam Beach Break",
+    "location": "Thiruvananthapuram, Kerala",
+    "category": "Beach",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 6200,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=900&q=80",
+    "summary": "Slow days on the red cliffs with sea views, cafes and sunset walks.",
+    "highlights": ["North Cliff sunset walk", "Janardhana Swamy Temple visit", "Optional surf lesson"],
+    "itinerary": [
+      { "day": 1, "title": "Cliff-top check in", "details": "Arrive from Thiruvananthapuram, check in near the cliff and walk the North Cliff promenade at sunset." },
+      { "day": 2, "title": "Beach and temple day", "details": "Morning at Papanasam Beach, a visit to the Janardhana Swamy Temple, and a free afternoon for a surf lesson or Ayurvedic massage." },
+      { "day": 3, "title": "Anjengo Fort and return", "details": "Short drive to Anjengo Fort and the backwaters at Kappil, then transfer back to the city." }
+    ],
+    "inclusions": ["2 nights sea-view stay", "Daily breakfast", "Airport or station transfers", "Anjengo Fort and Kappil sightseeing"],
+    "exclusions": ["Lunch and dinner", "Surf lesson and spa", "Personal expenses", "Travel insurance"]
+  },
+  {
+    "id": "hampi-heritage-4d",
+    "title": "Hampi Ruins & Boulder Trails",
+    "location": "Vijayanagara, Karnataka",
+    "category": "Heritage",
+    "duration": "4 Days / 3 Nights",
+    "pricePerPerson": 11200,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=900&q=80",
+    "summary": "Walk through the Vijayanagara empire among temples, bazaars and giant boulders.",
+    "highlights": ["Virupaksha Temple", "Vittala Temple stone chariot", "Hemakuta Hill sunset"],
+    "itinerary": [
+      { "day": 1, "title": "Arrive in Hampi", "details": "Pick-up from Hospet, check in, and visit the Virupaksha Temple and Hampi Bazaar at golden hour." },
+      { "day": 2, "title": "Royal Centre", "details": "Explore the Lotus Mahal, Elephant Stables and Queen's Bath, then watch sunset from Hemakuta Hill." },
+      { "day": 3, "title": "Vittala and the river", "details": "See the Vittala Temple stone chariot and musical pillars, then take a coracle ride on the Tungabhadra." },
+      { "day": 4, "title": "Sunrise and departure", "details": "Climb Matanga Hill for sunrise, breakfast, and drop-off at Hospet station." }
+    ],
+    "inclusions": ["3 nights heritage stay", "Daily breakfast", "Local guide for two days", "Monument entry tickets", "Coracle ride"],
+    "exclusions": ["Lunch and dinner", "Train or flight to Hospet", "Bicycle rental", "Personal expenses"]
+  },
+  {
+    "id": "mysuru-palace-3d",
+    "title": "Mysuru Palaces & Silk Trail",
+    "location": "Mysuru, Karnataka",
+    "category": "Heritage",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 6800,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1600100397608-f010f4b3a4a6?auto=format&fit=crop&w=900&q=80",
+    "summary": "Royal palaces, sandalwood markets and Chamundi Hill in one easy city break.",
+    "highlights": ["Mysore Palace tour", "Chamundi Hill and Nandi statue", "Devaraja Market walk"],
+    "itinerary": [
+      { "day": 1, "title": "Palace day", "details": "Guided tour of Mysore Palace, then Jaganmohan Palace, and the evening palace lighting on days it is switched on." },
+      { "day": 2, "title": "Hill and markets", "details": "Drive up Chamundi Hill, see the giant Nandi, then walk Devaraja Market for spices, silk and sandalwood." },
+      { "day": 3, "title": "Srirangapatna and return", "details": "Day trip to Srirangapatna and Brindavan Gardens, then evening return transfer." }
+    ],
+    "inclusions": ["2 nights hotel stay", "Daily breakfast", "AC cab for sightseeing", "Palace entry tickets"],
+    "exclusions": ["Lunch and dinner", "Travel to Mysuru", "Camera fees", "Personal expenses"]
+  },
+  {
+    "id": "wayanad-trek-3d",
+    "title": "Wayanad Peaks & Caves Trek",
+    "location": "Wayanad, Kerala",
+    "category": "Adventure",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 8200,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&w=900&q=80",
+    "summary": "Climb to Chembra Peak, explore Edakkal Caves and sleep in a forest-edge camp.",
+    "highlights": ["Chembra Peak heart-shaped lake trek", "Edakkal Caves climb", "Bamboo rafting at Kuruva Island"],
+    "itinerary": [
+      { "day": 1, "title": "Edakkal Caves", "details": "Reach Wayanad by noon, climb to the Edakkal Caves for rock carvings and views, and settle into camp." },
+      { "day": 2, "title": "Chembra Peak trek", "details": "Guided early-morning trek to the heart-shaped lake on Chembra Peak, with a packed lunch on the trail." },
+      { "day": 3, "title": "Kuruva Island and return", "details": "Bamboo rafting and a short forest walk at Kuruva Island before the drive back to Kozhikode." }
+    ],
+    "inclusions": ["2 nights camp or forest stay", "All meals on trek days", "Trek guide and permits", "Bamboo rafting", "Transfers from Kozhikode"],
+    "exclusions": ["Trekking shoes and gear", "Travel insurance", "Personal expenses", "Meals on arrival day"]
+  },
+  {
+    "id": "coorg-coffee-3d",
+    "title": "Coorg Coffee Estate Retreat",
+    "location": "Kodagu, Karnataka",
+    "category": "Hill Station",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 8900,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=900&q=80",
+    "summary": "Stay among coffee and pepper plantations with waterfalls and Coorgi food.",
+    "highlights": ["Plantation walk and coffee tasting", "Abbey Falls", "Raja's Seat sunset"],
+    "itinerary": [
+      { "day": 1, "title": "Into the plantations", "details": "Drive from Mysuru, check in at the estate and take a guided plantation walk with a fresh coffee tasting." },
+      { "day": 2, "title": "Falls and viewpoints", "details": "Visit Abbey Falls, the Namdroling Monastery at Bylakuppe, and Raja's Seat for sunset." },
+      { "day": 3, "title": "Dubare and departure", "details": "Morning at Dubare Elephant Camp, a Coorgi lunch, then transfer back to Mysuru." }
+    ],
+    "inclusions": ["2 nights estate stay", "Daily breakfast and dinner", "Plantation walk and tasting", "AC cab for sightseeing"],
+    "exclusions": ["Lunch except on day 3", "Dubare activity fees", "Personal expenses", "Travel insurance"]
+  },
+  {
+    "id": "dandeli-rafting-3d",
+    "title": "Dandeli White-Water & Jungle Camp",
+    "location": "Uttara Kannada, Karnataka",
+    "category": "Adventure",
+    "duration": "3 Days / 2 Nights",
+    "pricePerPerson": 9400,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=900&q=80",
+    "summary": "Raft the Kali river, kayak calm stretches and spot wildlife from a jungle camp.",
+    "highlights": ["Kali river white-water rafting", "Kayaking and coracle ride", "Guided jungle safari walk"],
+    "itinerary": [
+      { "day": 1, "title": "Camp check in", "details": "Arrive at the riverside camp, safety briefing, and an evening campfire with local food." },
+      { "day": 2, "title": "Rafting day", "details": "Grade 2 and 3 white-water rafting on the Kali, kayaking on the calm stretch, and a short jungle walk after lunch." },
+      { "day": 3, "title": "Syntheri Rocks and exit", "details": "Visit Syntheri Rocks and the Supa Dam viewpoint, then transfer to Hubballi." }
+    ],
+    "inclusions": ["2 nights jungle camp", "All meals", "Rafting, kayaking and safety gear", "Guided jungle walk", "Transfers from Hubballi"],
+    "exclusions": ["Photo and video packages", "Travel to Hubballi", "Personal expenses", "Travel insurance"]
+  }
+]

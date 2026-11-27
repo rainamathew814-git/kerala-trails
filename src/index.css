@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paddy font-body text-ink antialiased; }
+  :focus-visible { outline: 2px solid #C8A24A; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  /* Woven gold border, inspired by the kasavu saree edge. Used once under the header. */
+  .kasavu {
+    height: 12px;
+    background:
+      linear-gradient(#C8A24A, #C8A24A) top / 100% 2px no-repeat,
+      linear-gradient(#C8A24A, #C8A24A) bottom / 100% 2px no-repeat,
+      repeating-linear-gradient(90deg, #C8A24A 0 6px, transparent 6px 12px) center / 100% 4px no-repeat;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-lagoon px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ink disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-ink ring-1 ring-inset ring-ink/20 transition-colors hover:bg-mist;
+  }
+}
